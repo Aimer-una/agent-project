@@ -2,3 +2,66 @@
 2026-03-23 12:59:28 - agent - ERROR - logger_handler.py:92 - 错误信息
 2026-03-23 12:59:28 - agent - DEBUG - logger_handler.py:93 - 调试信息
 2026-03-23 12:59:28 - agent - WARNING - logger_handler.py:94 - 警告信息
+2026-03-23 19:02:23 - agent - ERROR - vector_store.py:95 - [加载知识库] D:\python+ai\code\agent-project\data\故障排除.txt 加载失败：Error loading D:\python+ai\code\agent-project\data\故障排除.txt
+Traceback (most recent call last):
+  File "D:\python+ai\dev\python\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\python+ai\code\agent-project\rag\vector_store.py", line 78, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "D:\python+ai\code\agent-project\rag\vector_store.py", line 54, in get_file_documents
+    return txt_loader(read_path)
+  File "D:\python+ai\code\agent-project\utils\file_handler.py", line 74, in txt_loader
+    return TextLoader(filepath).load()
+  File "D:\python+ai\dev\python\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\python+ai\dev\python\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\python+ai\code\agent-project\data\故障排除.txt
+2026-03-23 19:02:23 - agent - ERROR - vector_store.py:95 - [加载知识库] D:\python+ai\code\agent-project\data\维护保养.txt 加载失败：Error loading D:\python+ai\code\agent-project\data\维护保养.txt
+Traceback (most recent call last):
+  File "D:\python+ai\dev\python\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\python+ai\code\agent-project\rag\vector_store.py", line 78, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "D:\python+ai\code\agent-project\rag\vector_store.py", line 54, in get_file_documents
+    return txt_loader(read_path)
+  File "D:\python+ai\code\agent-project\utils\file_handler.py", line 74, in txt_loader
+    return TextLoader(filepath).load()
+  File "D:\python+ai\dev\python\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\python+ai\dev\python\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\python+ai\code\agent-project\data\维护保养.txt
+2026-03-23 19:02:23 - agent - ERROR - vector_store.py:95 - [加载知识库] D:\python+ai\code\agent-project\data\选购指南.txt 加载失败：Error loading D:\python+ai\code\agent-project\data\选购指南.txt
+Traceback (most recent call last):
+  File "D:\python+ai\dev\python\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 8: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\python+ai\code\agent-project\rag\vector_store.py", line 78, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "D:\python+ai\code\agent-project\rag\vector_store.py", line 54, in get_file_documents
+    return txt_loader(read_path)
+  File "D:\python+ai\code\agent-project\utils\file_handler.py", line 74, in txt_loader
+    return TextLoader(filepath).load()
+  File "D:\python+ai\dev\python\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\python+ai\dev\python\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\python+ai\code\agent-project\data\选购指南.txt
+2026-03-23 19:11:21 - agent - INFO - vector_store.py:92 - [加载知识库] D:\python+ai\code\agent-project\data\故障排除.txt 内容加载成功
+2026-03-23 19:11:31 - agent - INFO - vector_store.py:92 - [加载知识库] D:\python+ai\code\agent-project\data\维护保养.txt 内容加载成功
+2026-03-23 19:11:33 - agent - INFO - vector_store.py:92 - [加载知识库] D:\python+ai\code\agent-project\data\选购指南.txt 内容加载成功
