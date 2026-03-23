@@ -72,3 +72,9 @@ RuntimeError: Error loading D:\python+ai\code\agent-project\data\选购指南.tx
 2026-03-23 20:45:24 - agent - INFO - vector_store.py:74 - [加载知识库] D:\python+ai\code\agent-project\data\故障排除.txt 内容已经存在于知识库，跳过
 2026-03-23 20:45:24 - agent - INFO - vector_store.py:74 - [加载知识库] D:\python+ai\code\agent-project\data\维护保养.txt 内容已经存在于知识库，跳过
 2026-03-23 20:45:24 - agent - INFO - vector_store.py:74 - [加载知识库] D:\python+ai\code\agent-project\data\选购指南.txt 内容已经存在于知识库，跳过
+2026-03-23 22:14:09 - agent - INFO - vector_store.py:74 - [加载知识库] D:\python+ai\code\agent-project\data\扫地机器人100问.pdf 内容已经存在于知识库，跳过
+2026-03-23 22:14:09 - agent - INFO - vector_store.py:74 - [加载知识库] D:\python+ai\code\agent-project\data\扫地机器人100问2.txt 内容已经存在于知识库，跳过
+2026-03-23 22:14:09 - agent - INFO - vector_store.py:74 - [加载知识库] D:\python+ai\code\agent-project\data\扫拖一体机器人100问.txt 内容已经存在于知识库，跳过
+2026-03-23 22:14:09 - agent - INFO - vector_store.py:74 - [加载知识库] D:\python+ai\code\agent-project\data\故障排除.txt 内容已经存在于知识库，跳过
+2026-03-23 22:14:09 - agent - INFO - vector_store.py:74 - [加载知识库] D:\python+ai\code\agent-project\data\维护保养.txt 内容已经存在于知识库，跳过
+2026-03-23 22:14:09 - agent - INFO - vector_store.py:74 - [加载知识库] D:\python+ai\code\agent-project\data\选购指南.txt 内容已经存在于知识库，跳过

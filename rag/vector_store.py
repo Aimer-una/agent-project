@@ -60,6 +60,7 @@ class VectorStoreService:
                 return []
 
         allowed_files_path = listdir_with_allowed_type(
+            # 拿到要加入到向量数据库的文件的相对路径并转为绝对路径
             get_abs_path(chroma_config["data_path"]),
             tuple(chroma_config["allow_knowledge_file_type"])
         )
