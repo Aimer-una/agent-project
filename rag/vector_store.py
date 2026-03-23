@@ -45,9 +45,9 @@ class VectorStoreService:
                         return True
             return False
 
-        def save_md5_hex(md5_for_check):
+        def save_md5_hex(md5_for_save):
             with open(get_abs_path(chroma_config["md5_hex_store"]),"a",encoding="utf-8") as f:
-                f.write(md5_for_check+"\n")
+                f.write(md5_for_save+"\n")
 
         def get_file_documents(read_path:str):
             if read_path.endswith("txt"):
