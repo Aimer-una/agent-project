@@ -1,0 +1,30 @@
+2026-03-24 19:27:47 - agent - INFO - middleware.py:35 - [log_before_model]: 即将调用模型，带有1条消息，消息如下：
+2026-03-24 19:27:47 - agent - INFO - middleware.py:38 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 19:27:47 - agent - INFO - middleware.py:39 - [log_before_model][HumanMessage]: 扫地机器人在我所在地区的气温下如何保养
+2026-03-24 19:32:06 - agent - INFO - middleware.py:35 - [log_before_model]: 即将调用模型，带有1条消息，消息如下：
+2026-03-24 19:32:06 - agent - INFO - middleware.py:38 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 19:32:06 - agent - INFO - middleware.py:39 - [log_before_model][HumanMessage]: 扫地机器人在我所在地区的气温下如何保养
+2026-03-24 19:32:12 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: get_user_location
+2026-03-24 19:32:12 - agent - INFO - middleware.py:20 - [tool monitor]参数: {}
+2026-03-24 19:32:12 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-03-24 19:32:12 - agent - INFO - middleware.py:35 - [log_before_model]: 即将调用模型，带有3条消息，消息如下：
+2026-03-24 19:32:12 - agent - INFO - middleware.py:38 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 19:32:12 - agent - INFO - middleware.py:39 - [log_before_model][ToolMessage]: 杭州
+2026-03-24 19:32:16 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: get_weather
+2026-03-24 19:32:16 - agent - INFO - middleware.py:20 - [tool monitor]参数: {'city': '杭州'}
+2026-03-24 19:32:16 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-24 19:32:16 - agent - INFO - middleware.py:35 - [log_before_model]: 即将调用模型，带有5条消息，消息如下：
+2026-03-24 19:32:16 - agent - INFO - middleware.py:38 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 19:32:16 - agent - INFO - middleware.py:39 - [log_before_model][ToolMessage]: 城市杭州天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近6小时内降雨概率极低
+2026-03-24 19:32:21 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: rag_summarize
+2026-03-24 19:32:21 - agent - INFO - middleware.py:20 - [tool monitor]参数: {'query': '扫地机器人在26摄氏度50%湿度环境下的保养方法'}
+2026-03-24 19:32:24 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 19:32:24 - agent - INFO - middleware.py:35 - [log_before_model]: 即将调用模型，带有7条消息，消息如下：
+2026-03-24 19:32:24 - agent - INFO - middleware.py:38 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 19:32:24 - agent - INFO - middleware.py:39 - [log_before_model][ToolMessage]: 参考资料中未提及扫地机器人在26摄氏度50%湿度环境下的具体保养方法。
+2026-03-24 19:32:26 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: rag_summarize
+2026-03-24 19:32:26 - agent - INFO - middleware.py:20 - [tool monitor]参数: {'query': '扫地机器人日常保养方法和注意事项'}
+2026-03-24 19:32:30 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 19:32:30 - agent - INFO - middleware.py:35 - [log_before_model]: 即将调用模型，带有9条消息，消息如下：
+2026-03-24 19:32:30 - agent - INFO - middleware.py:38 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 19:32:30 - agent - INFO - middleware.py:39 - [log_before_model][ToolMessage]: 扫地机器人日常保养需定期清理尘盒、滤网和滚刷，避免毛发缠绕；使用后及时倒掉垃圾并擦拭传感器；充电座应放置在干燥通风处；避免在潮湿或有水区域使用；长时间不用时应断电并存放于阴凉处。
