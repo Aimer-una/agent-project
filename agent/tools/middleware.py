@@ -9,6 +9,7 @@ from langgraph.types import Command
 from utils.logger_handler import logger
 from utils.prompt_loader import load_system_prompt, load_report_prompt
 
+# 包裹住每一个工具的调用过程，在执行前和执行后进行拦截。
 @wrap_tool_call
 def monitor_tool(
         # 请求数据封装
@@ -20,10 +21,15 @@ def monitor_tool(
     logger.info(f"[tool monitor]参数: {request.tool_call['args']}")
 
     try:
+        # 2. 【真正执行】调用原来的工具函数 (handler)
         result = handler(request)
         logger.info(f"[tool monitor]工具{request.tool_call['name']}调用成功")
+
+        # 3. 【核心逻辑】特殊处理：如果调用了 "fill_context_for_report"
         if request.tool_call["name"] == 'fill_context_for_report':
             logger.info(f"[tool monitor]fill_context_for_report工具被调用，注入上下文 report=True")
+            # 👇 关键动作：修改运行时上下文 (Runtime Context)
+            # 这就像按下了一个开关，告诉系统“接下来要写报告了！”
             request.runtime.context["report"] = True
         return result
     except Exception as e:

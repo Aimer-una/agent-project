@@ -28,3 +28,64 @@
 2026-03-24 19:32:30 - agent - INFO - middleware.py:35 - [log_before_model]: 即将调用模型，带有9条消息，消息如下：
 2026-03-24 19:32:30 - agent - INFO - middleware.py:38 - [log_before_model]: ----------省略已输出内容----------
 2026-03-24 19:32:30 - agent - INFO - middleware.py:39 - [log_before_model][ToolMessage]: 扫地机器人日常保养需定期清理尘盒、滤网和滚刷，避免毛发缠绕；使用后及时倒掉垃圾并擦拭传感器；充电座应放置在干燥通风处；避免在潮湿或有水区域使用；长时间不用时应断电并存放于阴凉处。
+2026-03-24 20:48:04 - agent - INFO - middleware.py:41 - [log_before_model]: 即将调用模型，带有1条消息，消息如下：
+2026-03-24 20:48:04 - agent - INFO - middleware.py:44 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 20:48:04 - agent - INFO - middleware.py:45 - [log_before_model][HumanMessage]: 在我当前的城市下，机器人如何保养
+2026-03-24 20:48:10 - agent - INFO - middleware.py:20 - [tool monitor]执行工具: get_user_location
+2026-03-24 20:48:10 - agent - INFO - middleware.py:21 - [tool monitor]参数: {}
+2026-03-24 20:48:10 - agent - INFO - middleware.py:26 - [tool monitor]工具get_user_location调用成功
+2026-03-24 20:48:10 - agent - INFO - middleware.py:41 - [log_before_model]: 即将调用模型，带有3条消息，消息如下：
+2026-03-24 20:48:10 - agent - INFO - middleware.py:44 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 20:48:10 - agent - INFO - middleware.py:45 - [log_before_model][ToolMessage]: 杭州
+2026-03-24 20:48:15 - agent - INFO - middleware.py:20 - [tool monitor]执行工具: get_weather
+2026-03-24 20:48:15 - agent - INFO - middleware.py:21 - [tool monitor]参数: {'city': '杭州'}
+2026-03-24 20:48:15 - agent - INFO - middleware.py:26 - [tool monitor]工具get_weather调用成功
+2026-03-24 20:48:16 - agent - INFO - middleware.py:41 - [log_before_model]: 即将调用模型，带有5条消息，消息如下：
+2026-03-24 20:48:16 - agent - INFO - middleware.py:44 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 20:48:16 - agent - INFO - middleware.py:45 - [log_before_model][ToolMessage]: 城市杭州天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近6小时内降雨概率极低
+2026-03-24 20:48:28 - agent - INFO - middleware.py:20 - [tool monitor]执行工具: rag_summarize
+2026-03-24 20:48:28 - agent - INFO - middleware.py:21 - [tool monitor]参数: {'query': '扫地机器人在干燥晴天、湿度50%、空气质量好的环境下如何保养'}
+2026-03-24 20:48:30 - agent - INFO - middleware.py:26 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 20:48:30 - agent - INFO - middleware.py:41 - [log_before_model]: 即将调用模型，带有7条消息，消息如下：
+2026-03-24 20:48:30 - agent - INFO - middleware.py:44 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 20:48:30 - agent - INFO - middleware.py:45 - [log_before_model][ToolMessage]: 在干燥晴天、湿度50%、空气质量好的环境下，扫地机器人无需特殊保养，保持常规清洁即可。
+2026-03-24 20:49:13 - agent - INFO - middleware.py:41 - [log_before_model]: 即将调用模型，带有1条消息，消息如下：
+2026-03-24 20:49:13 - agent - INFO - middleware.py:44 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 20:49:13 - agent - INFO - middleware.py:45 - [log_before_model][HumanMessage]: 请帮我生成我的使用报告
+2026-03-24 20:49:17 - agent - INFO - middleware.py:20 - [tool monitor]执行工具: get_user_id
+2026-03-24 20:49:17 - agent - INFO - middleware.py:21 - [tool monitor]参数: {}
+2026-03-24 20:49:17 - agent - INFO - middleware.py:26 - [tool monitor]工具get_user_id调用成功
+2026-03-24 20:49:17 - agent - INFO - middleware.py:41 - [log_before_model]: 即将调用模型，带有3条消息，消息如下：
+2026-03-24 20:49:17 - agent - INFO - middleware.py:44 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 20:49:17 - agent - INFO - middleware.py:45 - [log_before_model][ToolMessage]: 1002
+2026-03-24 20:49:19 - agent - INFO - middleware.py:20 - [tool monitor]执行工具: get_current_month
+2026-03-24 20:49:19 - agent - INFO - middleware.py:21 - [tool monitor]参数: {}
+2026-03-24 20:49:19 - agent - INFO - middleware.py:26 - [tool monitor]工具get_current_month调用成功
+2026-03-24 20:49:19 - agent - INFO - middleware.py:41 - [log_before_model]: 即将调用模型，带有5条消息，消息如下：
+2026-03-24 20:49:19 - agent - INFO - middleware.py:44 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 20:49:19 - agent - INFO - middleware.py:45 - [log_before_model][ToolMessage]: 2025-05
+2026-03-24 20:49:22 - agent - INFO - middleware.py:20 - [tool monitor]执行工具: fill_context_for_report
+2026-03-24 20:49:22 - agent - INFO - middleware.py:21 - [tool monitor]参数: {}
+2026-03-24 20:49:22 - agent - INFO - middleware.py:26 - [tool monitor]工具fill_context_for_report调用成功
+2026-03-24 20:49:22 - agent - INFO - middleware.py:30 - [tool monitor]fill_context_for_report工具被调用，注入上下文 report=True
+2026-03-24 20:49:22 - agent - INFO - middleware.py:41 - [log_before_model]: 即将调用模型，带有7条消息，消息如下：
+2026-03-24 20:49:22 - agent - INFO - middleware.py:44 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 20:49:22 - agent - INFO - middleware.py:45 - [log_before_model][ToolMessage]: fill_context_for_report已调用
+2026-03-24 20:49:25 - agent - INFO - middleware.py:20 - [tool monitor]执行工具: fetch_external_data
+2026-03-24 20:49:25 - agent - INFO - middleware.py:21 - [tool monitor]参数: {'user_id': '1002', 'month': '2025-05'}
+2026-03-24 20:49:25 - agent - INFO - middleware.py:26 - [tool monitor]工具fetch_external_data调用成功
+2026-03-24 20:49:26 - agent - INFO - middleware.py:41 - [log_before_model]: 即将调用模型，带有9条消息，消息如下：
+2026-03-24 20:49:26 - agent - INFO - middleware.py:44 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 20:49:26 - agent - INFO - middleware.py:45 - [log_before_model][ToolMessage]: {"特征": "70㎡公寓 | 情侣 | 瓷砖", "效率": "覆盖率:90%\\n避障失败:0次/周", "耗材": "边刷寿命:剩余50天\\n尘盒清理:每4天", "对比": "拖地功能使用率优于同类10%"}
+2026-03-24 20:49:32 - agent - INFO - middleware.py:20 - [tool monitor]执行工具: rag_summarize
+2026-03-24 20:49:32 - agent - INFO - middleware.py:21 - [tool monitor]参数: {'query': '扫地机器人边刷更换周期和尘盒清理频率'}
+2026-03-24 20:49:37 - agent - INFO - middleware.py:26 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 20:49:38 - agent - INFO - middleware.py:41 - [log_before_model]: 即将调用模型，带有11条消息，消息如下：
+2026-03-24 20:49:38 - agent - INFO - middleware.py:44 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 20:49:38 - agent - INFO - middleware.py:45 - [log_before_model][ToolMessage]: 边刷建议每3-6个月更换一次，尘盒每次使用后都应清理。
+2026-03-24 20:49:40 - agent - INFO - middleware.py:20 - [tool monitor]执行工具: rag_summarize
+2026-03-24 20:49:40 - agent - INFO - middleware.py:21 - [tool monitor]参数: {'query': '瓷砖地面扫地机器人使用建议'}
+2026-03-24 20:49:44 - agent - INFO - middleware.py:26 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 20:49:46 - agent - INFO - middleware.py:41 - [log_before_model]: 即将调用模型，带有13条消息，消息如下：
+2026-03-24 20:49:46 - agent - INFO - middleware.py:44 - [log_before_model]: ----------省略已输出内容----------
+2026-03-24 20:49:46 - agent - INFO - middleware.py:45 - [log_before_model][ToolMessage]: 瓷砖地面使用扫地机器人时，建议选择带有橡胶滚刷或软毛刷的机型，避免硬质滚刷刮花地面；确保地面无尖锐杂物以防损伤机器人底部传感器；定期清理机器人边刷和滚刷，防止缠绕影响清洁效果；可开启湿拖功能进行二次清洁，但需控制水量避免打滑。
